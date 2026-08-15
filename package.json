@@ -1,0 +1,12 @@
+{
+  "name": "satoshi-calculator",
+  "version": "1.0.0",
+  "description": "Real-time Bitcoin / Sats / EUR / USD converter",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

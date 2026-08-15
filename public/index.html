@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satoshi Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>₿</text></svg>" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>₿ Satoshi Calculator</h1>
+      <p class="subtitle">Real-time Bitcoin conversion</p>
+
+      <div class="card">
+        <div class="field">
+          <label for="eur">EUR</label>
+          <div class="input-wrap">
+            <span class="symbol">€</span>
+            <input
+              type="text"
+              id="eur"
+              inputmode="decimal"
+              placeholder="0.00"
+              value="1"
+              autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="usd">USD</label>
+          <div class="input-wrap">
+            <span class="symbol">$</span>
+            <input
+              type="text"
+              id="usd"
+              inputmode="decimal"
+              placeholder="0.00"
+              autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="field">
+          <label for="sats">Sats</label>
+          <div class="input-wrap">
+            <span class="symbol">⚡</span>
+            <input
+              type="text"
+              id="sats"
+              inputmode="decimal"
+              placeholder="0"
+              autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="btc">BTC</label>
+          <div class="input-wrap">
+            <span class="symbol">₿</span>
+            <input
+              type="text"
+              id="btc"
+              inputmode="decimal"
+              placeholder="0.00000000"
+              autocomplete="off" />
+          </div>
+        </div>
+      </div>
+
+      <div class="prices" id="prices">
+        <span id="price-info">Fetching prices…</span>
+        <button id="refresh-btn" title="Refresh prices">↻</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
